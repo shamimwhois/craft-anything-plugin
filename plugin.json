@@ -1,0 +1,21 @@
+{
+  "name": "craft-anything",
+  "displayName": "Craft Anything — Clean-Room RE & Rebuild",
+  "version": "0.7.0",
+  "description": "Operate storytold/craft-anything (adapted from akillness/jeo-skills) for clean-room software inspection, evidence-backed reverse engineering of shipped binaries/apps/websites, durable investigation memory, and Study-Build-Check-Ready AI rebuilds.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Shamim",
+    "url": "https://github.com/shamimwhois"
+  },
+  "homepage": "https://github.com/shamimwhois/craft-anything-plugin#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shamimwhois/craft-anything-plugin"
+  },
+  "suggestedPrompts": [
+    "Run an offline preflight check for Craft Anything and inspect my local toolchain and coding agent readiness",
+    "Plan and run a Clean Room Study-Build-Check-Ready website rebuild with craft-anything-cli using evidence and approval gates",
+    "Start a durable Craft Anything investigation on a shipped binary or APK with brief, plan, hypotheses, evidence IDs, and handoff memory"
+  ]
+}

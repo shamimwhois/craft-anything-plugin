@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Craft Anything Plugin Logo">
+  <defs>
+    <linearGradient id="bgGrad" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="prismGrad" x1="36" y1="30" x2="92" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <!-- 10% safety margin around rounded square tile -->
+  <rect x="13" y="13" width="102" height="102" rx="22" fill="url(#bgGrad)" stroke="#38BDF8" stroke-width="2.5"/>
+  <!-- Clean-room blueprint grid accent -->
+  <path d="M32 42 H96 M32 86 H96 M42 32 V96 M86 32 V96" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1.5"/>
+  <!-- Hexagonal inspection prism -->
+  <polygon points="64,28 92,44 92,76 64,92 36,76 36,44" fill="none" stroke="url(#prismGrad)" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Inner clean-room lens + evidence reticle -->
+  <circle cx="64" cy="60" r="14" fill="#0F172A" stroke="#F8FAFC" stroke-width="3.5"/>
+  <circle cx="64" cy="60" r="4.5" fill="#38BDF8"/>
+  <!-- Rebuild spark ticks -->
+  <path d="M64 38 V43 M64 77 V82 M42 60 H47 M81 60 H86" stroke="#F8FAFC" stroke-width="3" stroke-linecap="round"/>
+  <!-- Bottom status bar motif (Study -> Build -> Check -> Ready) -->
+  <rect x="44" y="99" width="8" height="4" rx="2" fill="#38BDF8"/>
+  <rect x="55" y="99" width="8" height="4" rx="2" fill="#818CF8"/>
+  <rect x="66" y="99" width="8" height="4" rx="2" fill="#34D399"/>
+  <rect x="77" y="99" width="7" height="4" rx="2" fill="#F8FAFC"/>
+</svg>
